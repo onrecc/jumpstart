@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c1bdllfn27def"
+path="res://.godot/imported/Snowland.mp3-422a5025a13ad592c70ebe1784833e01.mp3str"
+
+[deps]
+
+source_file="res://Snowland Collection/Snowland.mp3"
+dest_files=["res://.godot/imported/Snowland.mp3-422a5025a13ad592c70ebe1784833e01.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
