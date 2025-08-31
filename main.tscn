@@ -1,0 +1,122 @@
+[gd_scene load_steps=8 format=4 uid="uid://bambncvikm75g"]
+
+[ext_resource type="Texture2D" uid="uid://dtc6fucp3pu85" path="res://icon.svg" id="1_2exgg"]
+[ext_resource type="Script" path="res://player.gd" id="1_8lhrm"]
+[ext_resource type="Texture2D" uid="uid://cctylrxn5gshh" path="res://4 - Winter World/Terrain (16 x 16).png" id="2_rf2se"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_og0bx"]
+size = Vector2(37, 37)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_l8n7i"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_410kl"]
+texture = ExtResource("2_rf2se")
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:1/0 = 0
+11:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:2/0 = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:2/0 = 0
+5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:2/0 = 0
+11:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:3/0 = 0
+1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:3/0 = 0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:3/0 = 0
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:3/0 = 0
+4:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:3/0 = 0
+5:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:3/0 = 0
+6:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:3/0 = 0
+7:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:3/0 = 0
+9:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:3/0 = 0
+10:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:3/0 = 0
+11:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:3/0 = 0
+12:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:3/0 = 0
+13:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:3/0 = 0
+15:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:4/0 = 0
+1:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:4/0 = 0
+2:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:4/0 = 0
+3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:4/0 = 0
+4:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:4/0 = 0
+5:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:4/0 = 0
+6:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:4/0 = 0
+7:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:4/0 = 0
+11:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:5/0 = 0
+3:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:5/0 = 0
+4:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:5/0 = 0
+5:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:5/0 = 0
+11:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:6/0 = 0
+3:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:6/0 = 0
+4:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:6/0 = 0
+5:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:8/0 = 0
+4:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSet" id="TileSet_dhyex"]
+physics_layer_0/collision_layer = 1
+physics_layer_0/physics_material = SubResource("PhysicsMaterial_l8n7i")
+sources/0 = SubResource("TileSetAtlasSource_410kl")
+
+[node name="Main" type="Node2D"]
+
+[node name="Player" type="CharacterBody2D" parent="."]
+position = Vector2(102, 455)
+script = ExtResource("1_8lhrm")
+
+[node name="Sprite2D" type="Sprite2D" parent="Player"]
+position = Vector2(0.5, -0.5)
+scale = Vector2(0.289063, 0.289063)
+texture = ExtResource("1_2exgg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player"]
+position = Vector2(0.5, -0.5)
+shape = SubResource("RectangleShape2D_og0bx")
+
+[node name="Camera2D" type="Camera2D" parent="Player"]
+limit_bottom = 670
+limit_smoothed = true
+position_smoothing_enabled = true
+position_smoothing_speed = 6.825
+
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
+scale = Vector2(2, 2)
+tile_map_data = PackedByteArray("AAAAAA8AAAAEAAEAAAABAA8AAAAEAAEAAAACAA8AAAAEAAEAAAADAA8AAAAEAAEAAAAEAA8AAAAEAAEAAAAFAA8AAAAEAAEAAAAGAA8AAAAEAAEAAAAHAA8AAAAEAAEAAAAIAA8AAAAFAAEAAAARAA8AAAADAAEAAAASAA8AAAAEAAEAAAATAA8AAAAEAAEAAAAUAA8AAAAEAAEAAAAVAA8AAAADAAMAAAAWAA8AAAAEAAMAAAAXAA8AAAAFAAMAAAAYAA8AAAAEAAEAAAAZAA8AAAAEAAEAAAAaAA8AAAAEAAEAAAAbAA8AAAAEAAEAAAAcAA8AAAAEAAEAAAAdAA8AAAAEAAEAAAAeAA8AAAAEAAEAAAAfAA8AAAAEAAEAAAAgAA8AAAAEAAEAAAAhAA8AAAAEAAEAAAAiAA8AAAAEAAEAAAAjAA8AAAAEAAEAAAAAABAAAAAEAAMAAAAAABEAAAAEAAMAAAAAABIAAAAEAAMAAAAAABMAAAAEAAMAAAAAABQAAAAEAAMAAAABABAAAAAEAAMAAAABABEAAAAEAAMAAAABABIAAAAEAAMAAAABABMAAAAEAAMAAAABABQAAAAEAAMAAAACABAAAAAEAAMAAAACABEAAAAEAAMAAAACABIAAAAEAAMAAAACABMAAAAEAAMAAAACABQAAAAEAAMAAAADABAAAAAEAAMAAAADABEAAAAEAAMAAAADABIAAAAEAAMAAAADABMAAAAEAAMAAAADABQAAAAEAAMAAAAEABAAAAAEAAMAAAAEABEAAAAEAAMAAAAEABIAAAAEAAMAAAAEABMAAAAEAAMAAAAEABQAAAAEAAMAAAAFABAAAAAEAAMAAAAFABEAAAAEAAMAAAAFABIAAAAEAAMAAAAFABMAAAAEAAMAAAAFABQAAAAEAAMAAAAGABAAAAAEAAMAAAAGABEAAAAEAAMAAAAGABIAAAAEAAMAAAAGABMAAAAEAAMAAAAGABQAAAAEAAMAAAAHABAAAAAEAAMAAAAHABEAAAAEAAMAAAAHABIAAAAEAAMAAAAHABMAAAAEAAMAAAAHABQAAAAEAAMAAAAIABAAAAAFAAIAAAAIABEAAAAFAAIAAAAIABIAAAAFAAMAAAAIABMAAAAEAAMAAAAIABQAAAAEAAMAAAAJABIAAAAEAAEAAAAJABMAAAAEAAMAAAAJABQAAAAEAAMAAAAKABIAAAAEAAEAAAAKABMAAAAEAAMAAAAKABQAAAAEAAMAAAALABIAAAAEAAEAAAALABMAAAAEAAMAAAALABQAAAAEAAMAAAAMABIAAAAEAAEAAAAMABMAAAAEAAMAAAAMABQAAAAEAAMAAAANABIAAAAEAAEAAAANABMAAAAEAAMAAAANABQAAAAEAAMAAAAOABIAAAAEAAEAAAAOABMAAAAEAAMAAAAOABQAAAAEAAMAAAAPABIAAAAEAAEAAAAPABMAAAAEAAMAAAAPABQAAAAEAAMAAAAQABIAAAAEAAEAAAAQABMAAAAEAAMAAAAQABQAAAAEAAMAAAARABAAAAADAAIAAAARABEAAAADAAIAAAARABIAAAADAAMAAAARABMAAAAEAAMAAAARABQAAAAEAAMAAAASABAAAAAEAAMAAAASABEAAAAEAAMAAAASABIAAAAEAAMAAAASABMAAAAEAAMAAAASABQAAAAEAAMAAAATABAAAAAEAAMAAAATABEAAAAEAAMAAAATABIAAAAEAAMAAAATABMAAAAEAAMAAAATABQAAAAEAAMAAAAUABAAAAAEAAMAAAAUABEAAAAEAAMAAAAUABIAAAAEAAMAAAAUABMAAAAEAAMAAAAUABQAAAAEAAMAAAAVABAAAAAEAAMAAAAVABEAAAAEAAMAAAAVABIAAAAEAAMAAAAVABMAAAAEAAMAAAAVABQAAAAEAAMAAAAWABAAAAAEAAMAAAAWABEAAAAEAAMAAAAWABIAAAAEAAMAAAAWABMAAAAEAAMAAAAWABQAAAAEAAMAAAAXABAAAAAEAAMAAAAXABEAAAAEAAMAAAAXABIAAAAEAAMAAAAXABMAAAAEAAMAAAAXABQAAAAEAAMAAAAYABAAAAAEAAMAAAAYABEAAAAEAAMAAAAYABIAAAAEAAMAAAAYABMAAAAEAAMAAAAYABQAAAAEAAMAAAAZABAAAAAEAAMAAAAZABEAAAAEAAMAAAAZABIAAAAEAAMAAAAZABMAAAAEAAMAAAAZABQAAAAEAAMAAAAaABAAAAAEAAMAAAAaABEAAAAEAAMAAAAaABIAAAAEAAMAAAAaABMAAAAEAAMAAAAaABQAAAAEAAMAAAAbABAAAAAEAAMAAAAbABEAAAAEAAMAAAAbABIAAAAEAAMAAAAbABMAAAAEAAMAAAAbABQAAAAEAAMAAAAcABAAAAAEAAMAAAAcABEAAAAEAAMAAAAcABIAAAAEAAMAAAAcABMAAAAEAAMAAAAcABQAAAAEAAMAAAAdABAAAAAEAAMAAAAdABEAAAAEAAMAAAAdABIAAAAEAAMAAAAdABMAAAAEAAMAAAAdABQAAAAEAAMAAAAeABAAAAAEAAMAAAAeABEAAAAEAAMAAAAeABIAAAAEAAMAAAAeABMAAAAEAAMAAAAeABQAAAAEAAMAAAAfABAAAAAEAAMAAAAfABEAAAAEAAMAAAAfABIAAAAEAAMAAAAfABMAAAAEAAMAAAAfABQAAAAEAAMAAAAgABAAAAAEAAMAAAAgABEAAAAEAAMAAAAgABIAAAAEAAMAAAAgABMAAAAEAAMAAAAgABQAAAAEAAMAAAAhABAAAAAEAAMAAAAhABEAAAAEAAMAAAAhABIAAAAEAAMAAAAhABMAAAAEAAMAAAAhABQAAAAEAAMAAAAiABAAAAAEAAMAAAAiABEAAAAEAAMAAAAiABIAAAAEAAMAAAAiABMAAAAEAAMAAAAiABQAAAAEAAMAAAAjABAAAAAEAAMAAAAjABEAAAAEAAMAAAAjABIAAAAEAAMAAAAjABMAAAAEAAMAAAAjABQAAAAEAAMAAAAWAAwAAAAEAAEAAAAXAAwAAAAFAAEAAAAVAAwAAAADAAEAAAAVAA0AAAADAAIAAAAVAA4AAAADAAIAAAAXAA0AAAAFAAIAAAAXAA4AAAAFAAIAAAAWAA0AAAAEAAMAAAAWAA4AAAAEAAMAAAALAAwAAAAKAAMAAAAMAAwAAAAKAAMAAAAKAAwAAAAJAAMAAAANAAwAAAANAAMAAAAIAAkAAAAPAAMAAAADAAcAAAAPAAMAAAA=")
+tile_set = SubResource("TileSet_dhyex")
+
+[node name="Background" type="Node2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="Background"]
